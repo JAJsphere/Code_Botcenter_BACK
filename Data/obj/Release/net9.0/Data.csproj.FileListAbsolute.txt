@@ -13,3 +13,4 @@ C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Data\obj\Release\net9.0\Data.dll
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Data\obj\Release\net9.0\refint\Data.dll
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Data\obj\Release\net9.0\Data.pdb
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Data\obj\Release\net9.0\ref\Data.dll
+C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Data\obj\Release\net9.0\Data.sourcelink.json

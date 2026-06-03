@@ -3,104 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\robotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\robotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dbcontext\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dbcontext\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dbcontext\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dbcontext\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\utilisateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\utilisateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\zonecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\zonecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\fonction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\fonction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\fonctioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\fonctioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\etatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\etatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\repository\\mysqlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|solutionrelative:repository\\mysqlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancespatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancespatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancesupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancesupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancespost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancespost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionsupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionsupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionspost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionspost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\zone\\dtozonesupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -111,52 +15,68 @@
       "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\zone\\dtozonespost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateur\\dtoutilisateursget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateur\\dtoutilisateursget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionsgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionsgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\zone\\dtozonesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\zone\\dtozonesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\zone\\dtozonesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\zone\\dtozonesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\zone\\dtozonesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\zone\\dtozonesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateur\\dtoutilisateursgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateur\\dtoutilisateursgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateurconnex\\dtoutilisateursconnex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateurconnex\\dtoutilisateursconnex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateur\\dtoutilisateursupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateur\\dtoutilisateursupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\etat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\etat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateur\\dtoutilisateursgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateur\\dtoutilisateursgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateur\\dtoutilisateursget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateur\\dtoutilisateursget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\role\\dtorolesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\role\\dtorolesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\robot\\dtorobotget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\robot\\dtorobotget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancesupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancesupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancespost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancespost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancespatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancespatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancesgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\maintenance\\dtomaintenancesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\maintenance\\dtomaintenancesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\etat\\dtoetatsgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -167,20 +87,104 @@
       "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\etat\\dtoetatsget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\repository\\bddobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|solutionrelative:repository\\bddobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\utilisateurconnex\\dtoutilisateursconnex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\utilisateurconnex\\dtoutilisateursconnex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionsupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionsupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\role\\dtorolesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\role\\dtorolesget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionspost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionspost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dto\\fonction\\dtofonctionsgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dto\\fonction\\dtofonctionsgetfiltre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\robotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\robotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\etatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\etatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dbcontext\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dbcontext\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\utilisateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\utilisateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\repository\\mysqlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|solutionrelative:repository\\mysqlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\fonctioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\fonctioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\controllers\\zonecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\controllers\\zonecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\fonction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\fonction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\zone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\zone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\dbcontext\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|solutionrelative:ap-final\\dbcontext\\apidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\etat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\etat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\repository\\bddobjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|solutionrelative:repository\\bddobjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\data\\data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B6F17353-ECCF-4F15-B761-2C272AFC4A58}|Data\\Data.csproj|solutionrelative:data\\data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\repository\\bddobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48420E19-4556-4B41-99DC-C9DD2F1A12FB}|Repository\\Repository.csproj|solutionrelative:repository\\bddobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{72ABB935-8C05-40F3-92CE-3C2360DD9721}|AP-FINAL\\AP-FINAL.csproj|c:\\users\\jadev\\downloads\\ap-final\\ap-final\\ap-final\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -205,116 +209,514 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "EtatController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\EtatController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\EtatController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\EtatController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\EtatController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCUAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "DTORolesGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T13:55:42.132Z"
+              "WhenOpened": "2026-03-26T07:40:39.222Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "MysqlRepository.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\MysqlRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\MysqlRepository.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\MysqlRepository.cs",
-              "RelativeToolTip": "Repository\\MysqlRepository.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAowFMAAAAzAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "DTOUtilisateursGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T12:10:12.774Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "RobotController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RobotController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\RobotController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RobotController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\RobotController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAADwvxkAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T09:12:05.021Z"
+              "WhenOpened": "2026-03-16T13:14:30.59Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "MaintenanceController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\MaintenanceController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\MaintenanceController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\MaintenanceController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\MaintenanceController.cs",
-              "ViewState": "AgIAAOUAAAAAAAAAAAAcwA4BAAAAAAAAAAAAAA==",
+              "Title": "DTOUtilisateursGetFiltre.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T09:15:02.517Z"
+              "WhenOpened": "2026-03-23T13:42:32.797Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Fonction.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Fonction.cs",
-              "RelativeDocumentMoniker": "Data\\Fonction.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Fonction.cs",
-              "RelativeToolTip": "Data\\Fonction.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAQwDsAAAAEAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "DTOUtilisateursUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T12:28:45.031Z"
+              "WhenOpened": "2026-03-30T12:12:00.705Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Maintenance.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Maintenance.cs",
-              "RelativeDocumentMoniker": "Data\\Maintenance.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Maintenance.cs",
-              "RelativeToolTip": "Data\\Maintenance.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAA8wA0AAAARAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "DTOUtilisateursConnex.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T12:29:25.29Z"
+              "WhenOpened": "2026-03-26T07:12:16.306Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "APIDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DBContext\\APIDbContext.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DBContext\\APIDbContext.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DBContext\\APIDbContext.cs",
-              "RelativeToolTip": "AP-FINAL\\DBContext\\APIDbContext.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAuwCkAAABOAAAAAAAAAA==",
+              "Title": "DTOZonesGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T09:32:13.687Z"
+              "WhenOpened": "2026-03-16T13:03:48.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DTOZonesGetFiltre.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:56:06.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DTOZonesPost.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:44:51.138Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DTOZonesUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:45:03.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Program.cs",
               "RelativeDocumentMoniker": "AP-FINAL\\Program.cs",
               "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Program.cs",
               "RelativeToolTip": "AP-FINAL\\Program.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAApwGkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T10:42:23.243Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
+              "Title": "DTORobotUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:45:49.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DTORobotPost.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:15:15.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DTORobotGetFiltre.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:20:00.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DTORobotGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:52:01.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DTOMaintenancesUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:55:31.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DTOMaintenancesPost.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:55:18.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DTOMaintenancesPatch.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:59:25.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DTOMaintenancesGetFiltre.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:18:32.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DTOMaintenancesGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:17:55.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DTOEtatsGetFiltre.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:53:43.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DTOEtatsGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:53:31.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DTOFonctionGet.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:13:08.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DTOFonctionsUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:26:33.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DTOFonctionsPost.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:26:21.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DTOFonctionsGetFiltre.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
+              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T13:12:50.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAA6wAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T13:19:43.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MaintenanceController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\MaintenanceController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\MaintenanceController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\MaintenanceController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\MaintenanceController.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAAwC0BAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:15:02.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RobotController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RobotController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\RobotController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RobotController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\RobotController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwv0IAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:12:05.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EtatController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\EtatController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\EtatController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\EtatController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\EtatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T13:55:42.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
               "Title": "AppUser.cs",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DBContext\\AppUser.cs",
               "RelativeDocumentMoniker": "AP-FINAL\\DBContext\\AppUser.cs",
               "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DBContext\\AppUser.cs",
               "RelativeToolTip": "AP-FINAL\\DBContext\\AppUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T09:42:39.319Z"
+              "WhenOpened": "2026-03-25T09:42:39.319Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 30,
+              "Title": "UtilisateurController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\UtilisateurController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\UtilisateurController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\UtilisateurController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\UtilisateurController.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAcwKoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:14:32.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T14:14:33.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "Data\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Utilisateur.cs",
+              "RelativeToolTip": "Data\\Utilisateur.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T13:12:11.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MysqlRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\MysqlRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\MysqlRepository.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\MysqlRepository.cs",
+              "RelativeToolTip": "Repository\\MysqlRepository.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAAIwFwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T12:10:12.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FonctionController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\FonctionController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\FonctionController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\FonctionController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\FonctionController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAuwJUAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:13:08.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ZoneController.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\ZoneController.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\ZoneController.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\ZoneController.cs",
+              "RelativeToolTip": "AP-FINAL\\Controllers\\ZoneController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAuwLIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:13:37.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Fonction.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Fonction.cs",
+              "RelativeDocumentMoniker": "Data\\Fonction.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Fonction.cs",
+              "RelativeToolTip": "Data\\Fonction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T12:28:45.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Zone.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Zone.cs",
+              "RelativeDocumentMoniker": "Data\\Zone.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Zone.cs",
+              "RelativeToolTip": "Data\\Zone.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T12:28:34.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Robot.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Robot.cs",
+              "RelativeDocumentMoniker": "Data\\Robot.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Robot.cs",
+              "RelativeToolTip": "Data\\Robot.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAEMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:59:13.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\appsettings.json",
               "RelativeDocumentMoniker": "AP-FINAL\\appsettings.json",
@@ -327,79 +729,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Utilisateur.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Utilisateur.cs",
-              "RelativeDocumentMoniker": "Data\\Utilisateur.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Utilisateur.cs",
-              "RelativeToolTip": "Data\\Utilisateur.cs",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAUwJ0AAAAiAAAAAAAAAA==",
+              "DocumentIndex": 40,
+              "Title": "APIDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DBContext\\APIDbContext.cs",
+              "RelativeDocumentMoniker": "AP-FINAL\\DBContext\\APIDbContext.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DBContext\\APIDbContext.cs",
+              "RelativeToolTip": "AP-FINAL\\DBContext\\APIDbContext.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwFAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T13:12:11.437Z"
+              "WhenOpened": "2026-03-25T09:32:13.687Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UtilisateurController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\UtilisateurController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\UtilisateurController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\UtilisateurController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\UtilisateurController.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 41,
+              "Title": "Maintenance.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Maintenance.cs",
+              "RelativeDocumentMoniker": "Data\\Maintenance.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Maintenance.cs",
+              "RelativeToolTip": "Data\\Maintenance.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAGwAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T09:14:32.648Z"
+              "WhenOpened": "2026-03-09T12:29:25.29Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "FonctionController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\FonctionController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\FonctionController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\FonctionController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\FonctionController.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAIwGcAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 42,
+              "Title": "Etat.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Etat.cs",
+              "RelativeDocumentMoniker": "Data\\Etat.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Etat.cs",
+              "RelativeToolTip": "Data\\Etat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T09:13:08.892Z"
+              "WhenOpened": "2026-03-09T12:29:12.313Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ZoneController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\ZoneController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\ZoneController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\ZoneController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\ZoneController.cs",
-              "ViewState": "AgIAAGIAAAAAAAAAAAAgwHQAAABmAAAAAAAAAA==",
+              "DocumentIndex": 43,
+              "Title": "BDDObjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\BDDObjectRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\BDDObjectRepository.cs",
+              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\BDDObjectRepository.cs",
+              "RelativeToolTip": "Repository\\BDDObjectRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T09:13:37.102Z"
+              "WhenOpened": "2026-06-03T09:11:54.777Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "RoleController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RoleController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\RoleController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\RoleController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\RoleController.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAowD0AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T14:14:33.898Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Robot.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Robot.cs",
-              "RelativeDocumentMoniker": "Data\\Robot.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Robot.cs",
-              "RelativeToolTip": "Data\\Robot.cs",
-              "ViewState": "AgIAALcAAAAAAAAAAAAQwNcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-19T14:59:13.665Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 44,
               "Title": "Data.csproj",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Data.csproj",
               "RelativeDocumentMoniker": "Data\\Data.csproj",
@@ -411,295 +793,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "AP-FINAL\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAYwBYAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T13:19:43.952Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "DTOMaintenancesPatch.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPatch.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T08:59:25.945Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "DTOMaintenancesPost.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesPost.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T08:55:18.783Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "DTOMaintenancesUpdate.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesUpdate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T08:55:31.308Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "DTOFonctionsPost.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsPost.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T09:26:21.616Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "DTOFonctionsUpdate.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsUpdate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T09:26:33.584Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "DTOZonesUpdate.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesUpdate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T08:45:03.075Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "DTOZonesPost.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesPost.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T08:44:51.138Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "DTORobotUpdate.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotUpdate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T07:45:49.158Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "DTORobotPost.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotPost.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAowAUAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-01T12:15:15.073Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "DTOUtilisateursGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T13:14:30.59Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "DTOMaintenancesGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T13:17:55.376Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "DTOMaintenancesGetFiltre.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Maintenance\\DTOMaintenancesGetFiltre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T13:18:32.53Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "DTOFonctionsGetFiltre.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionsGetFiltre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T13:12:50.08Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "DTOFonctionGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Fonction\\DTOFonctionGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T13:13:08.753Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "DTOZonesGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T13:03:48.842Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "DTOZonesGetFiltre.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Zone\\DTOZonesGetFiltre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T12:56:06.828Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "DTORobotGetFiltre.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotGetFiltre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T15:20:00.051Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "DTORobotGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Robot\\DTORobotGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T12:52:01.844Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "DTOUtilisateursUpdate.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursUpdate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T12:12:00.705Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "DTOUtilisateursGetFiltre.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Utilisateur\\DTOUtilisateursGetFiltre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T13:42:32.797Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "Etat.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Etat.cs",
-              "RelativeDocumentMoniker": "Data\\Etat.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Etat.cs",
-              "RelativeToolTip": "Data\\Etat.cs",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAgwG0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T12:29:12.313Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "DTOEtatsGetFiltre.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Etat\\DTOEtatsGetFiltre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-19T15:53:43.959Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "DTOEtatsGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Etat\\DTOEtatsGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-19T15:53:31.503Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 45,
               "Title": "BDDObject.cs",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\BDDObject.cs",
               "RelativeDocumentMoniker": "Repository\\BDDObject.cs",
@@ -711,43 +805,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "DTOUtilisateursConnex.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\UtilisateurConnex\\DTOUtilisateursConnex.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-26T07:12:16.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "DTORolesGet.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
-              "RelativeDocumentMoniker": "AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
-              "RelativeToolTip": "AP-FINAL\\DTO\\Role\\DTORolesGet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-26T07:40:39.222Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Zone.cs",
-              "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Zone.cs",
-              "RelativeDocumentMoniker": "Data\\Zone.cs",
-              "ToolTip": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Data\\Zone.cs",
-              "RelativeToolTip": "Data\\Zone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T12:28:34.567Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\AP-FINAL\\appsettings.Development.json",
               "RelativeDocumentMoniker": "AP-FINAL\\appsettings.Development.json",
@@ -759,7 +817,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "IBDDConnector.cs",
               "DocumentMoniker": "C:\\Users\\jadev\\Downloads\\AP-FINAL\\AP-FINAL\\Repository\\IBDDConnector.cs",
               "RelativeDocumentMoniker": "Repository\\IBDDConnector.cs",
@@ -771,7 +829,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "Microsoft.NET.TargetFrameworkInference.targets",
               "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\8.0.400\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",

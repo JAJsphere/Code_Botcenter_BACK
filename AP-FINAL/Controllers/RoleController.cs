@@ -17,59 +17,29 @@ namespace AP_FINAL.Controllers
 
 
 
-
-        // Renvoie tous les rôles (conversion en ma DTO pour les noms des champs plutôt que aspnetusers)
+        // Renvoit tous les rôles 
+        // Problème : Identity a ses propres noms de champs (name pour le nom du rôle, et des champs en plus inutiles)
+        // Mais moi je veux renvoyer que l'id et le libelle, car c'est comme ça qu'est faite ma DTORolesGet
+        // Je dois donc transformer l'objet Identity en ma DTO
         [Route("Search")]
         [HttpGet]
         [Authorize]
 
-        // On dit que la méthode renvoie une liste de DTORolesGet (notre DTO) au lieu de IdentityRole (l'objet d'Identity)
-        public IEnumerable<DTORolesGet> GetAllRoles()
+        public IEnumerable<DTORolesGet> GetAllRoles() // Renvoit une collection de DTORolesGet
         {
-            // _roleManager.Roles -> récupère tous les rôles en base (en gros : select * from aspnetroles)
-            // .Select() -> pour chaque rôle, on crée un nouveau DTORolesGet
+            // _roleManager.Roles -> Récupère tous les rôles en base de aspnetusersroles (select * from aspnetusersroles)
+            // Une ligne de rôles dans aspnetuserroles contient : id, name, normalizedName... etc etc -> C'est trop
+
+            // .Select() -> Pour chaque rôle, on ne garde que ce qu'il nous intéresse (id, name) et créer nouvel objet DTO avec seulement ces champs
             return _roleManager.Roles.Select(r => new DTORolesGet
             {
-                Id = r.Id,           // on prend le Id du rôle Identity et on le met dans Id du DTO
-                Libelle = r.Name ?? string.Empty  // on prend le Name du rôle Identity et on le renomme Libelle
-                                                  // ?? string.Empty -> si Name est null, on met une chaine vide à la place
-            }).ToList(); // .ToList() -> convertit le résultat en liste
+
+                // Correspondance des champs entre l'objet Identity et ma DTORolesGet
+                Id = r.Id,     // Je prends le champ Id de mon DTO, et je lui donne la valeur que contient ce champ dans aspnetusersroles
+                Libelle = r.Name ?? string.Empty // Je prends le libelle de mon DTO, et je lui donne la valeur que contient ce champ dans aspnetusersroles
+
+            }).ToList(); // Convertit le résultat en liste 
         }
 
-
-
-
-        // Ajouter un rôle
-        [Route("Add")]
-        [HttpPut]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action 
-        public async Task<ActionResult> Insert(string roleName)
-        {
-            IdentityResult result = await _roleManager.CreateAsync(new IdentityRole(roleName));
-            if (result.Succeeded)
-                return Ok(roleName);
-            else
-                return StatusCode(500);
-        }
-
-
-
-
-
-        // Supprimer un rôle
-        [Route("Delete")]
-        [HttpDelete]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action 
-        public async Task<ActionResult> Delete(string roleName)
-        {
-            IdentityRole role = await _roleManager.FindByNameAsync(roleName);
-            if (role == null) return StatusCode(400);
-
-            IdentityResult result = await _roleManager.DeleteAsync(role);
-            if (result.Succeeded)
-                return Ok(roleName);
-            else
-                return StatusCode(500);
-        }
     }
 }

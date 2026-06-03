@@ -32,31 +32,45 @@ namespace AP_FINAL.Controllers
             _configuration = configuration;
         }
 
-        // POST: api/auth/register
+
+
+
         [HttpPost("Register")]
-        public async Task<IActionResult> Register([FromBody] RegisterDto model)
+        public async Task<IActionResult> Register([FromBody] RegisterDto model) // Reçoit un ResgisterDTO
         {
+
+            // Vérifie que les données reçues respectent les règles définies dans mon RegisterDTO (Required, et EmailAddress)
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
+            // Création de l'objet AppUser en remplissant ses attributs par les valeurs reçue par la DTO du front
             var user = new AppUser
             {
-                UserName = model.Email,
+                UserName = model.Email, // Provient d'ItentityUser
                 Nom = model.Nom,
                 Prenom = model.Prenom,
                 IdZone = model.IdZone,
-                Email = model.Email
+                Email = model.Email // Provient d'ItentityUser
             };
 
+            // Insertion de l'utilisateur dans AspNetUsers via Identity (hash mdp automatique) + vérification du résultat
             var result = await _userManager.CreateAsync(user, model.Password);
 
+            // Si l'insertion a échoué -> on renvoie une 400 au front avec la liste des erreurs.
             if (!result.Succeeded)
                 return BadRequest(new { errors = result.Errors.Select(e => e.Description) });
+            // result.Errors.Select(e => e.Description) -> Parcourt toutes les erreurs et récupère juste leur message lisible, ex : "L'email est déjà utilisé"
 
+            // Assigne le rôle reçu du front (model.IdRole) à l'utilisateur dans la table AspNetUserRoles via Identity
             await _userManager.AddToRoleAsync(user, model.IdRole);
 
-            // Insérer aussi dans ta table Utilisateur
+            // Identity possède sa propre connexion à la BDD gérée par aspnet automatiquement
+
+
+            // Connexion à la base -> Pour s'occuper de ma classe Utilisateur 
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
+
+            // Création d'un objet Utilisateur en remplissant ses attributs avec les valeurs de la DTO (RegisterDTO, reçu par le front)
             Utilisateur utilisateur = new Utilisateur
             {
                 Prenom = model.Prenom,
@@ -64,10 +78,14 @@ namespace AP_FINAL.Controllers
                 IdZone = model.IdZone,
                 IdUser = user.Id  // GUID d'AspNetUsers
             };
-            repo.SaveObject(utilisateur);
+            repo.SaveObject(utilisateur); // Sauvegarde en BDD
 
+
+            // Récupération du rôle pour le renvoyer au front dans la réponse (car le rôle est dans aspnetusersroles)
             var roles = await _userManager.GetRolesAsync(user);
 
+            // Renvoie un code 200 de succès au front ainsi qu'un objet JSON qui contient un message de confirmation, l'objet user contenant toutes ses infos
+            // new tout seul = objet anonyme -> pas besoin d'une classe, juste pour structurer le JSON
             return Ok(new
             {
                 message = "Inscription réussie",
@@ -84,35 +102,47 @@ namespace AP_FINAL.Controllers
             });
         }
 
-        // POST: api/auth/login
+
+
+
+
         [HttpPost("Login")]
-        public async Task<IActionResult> Login([FromBody] LoginDto model)
+        public async Task<IActionResult> Login([FromBody] LoginDto model) // Reçoit un LoginDTO par le front
         {
+
+            // Vérifie que les données reçues respectent les règles définies dans mon RegisterDTO (Required, EmailAddress)
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
             // Vérifier que l'utilisateur existe
+            // Va chercher dans AspNetUsers si un utilisateur existe avec cet email (envoyé par DTO)
             var user = await _userManager.FindByEmailAsync(model.Email);
+
+            // Vérifie s'il existe 
             if (user == null)
                 return Unauthorized(new { message = "Email ou mot de passe incorrect" });
 
             // Vérifier le mot de passe
+            // CheckPasswordAsync -> Compare le mdp reçu du front avec le hash stocké dans AspNetUsers (user contient tout dont passwordhash)
             var isValidPassword = await _userManager.CheckPasswordAsync(user, model.Password);
+            // Si le mdp ne correspond pas
             if (!isValidPassword)
                 return Unauthorized(new { message = "Email ou mot de passe incorrect" });
 
             // Générer les tokens
-            var roles = await _userManager.GetRolesAsync(user);
-            var token = _tokenService.GenerateAccessToken(user, roles);
-            var refreshToken = _tokenService.GenerateRefreshToken();
+            var roles = await _userManager.GetRolesAsync(user); // Récupère les rôles de l'utilisateur dans aspnetusersroles
+            var token = _tokenService.GenerateAccessToken(user, roles); // Génère le token avec les infos de l'utilisateur et ses rôles dedans
+            var refreshToken = _tokenService.GenerateRefreshToken(); // Génère le token de refresh pour renouveler le JWT quand il expire sans se reco (non utilisé)
+            
 
+            // Envoie d'un code 200 de succès au front avec l'objet LoginResponseDTO contenant des infos sur le token et l'utilisateur
             return Ok(new LoginResponseDTO
             {
-
+                // Infos token
                 accessToken = token,
                 refreshToken = refreshToken,
                 expiresIn = 10800,
-                user = new DTOUtilisateursConnex
+                user = new DTOUtilisateursConnex // Infos de l'utilisateur connecté
                 {
                     IdUser = user.Id,
                     Email = user.Email, 
@@ -123,25 +153,31 @@ namespace AP_FINAL.Controllers
         }
 
 
-        // GET: api/utilisateurs
+
+
         [HttpGet("Search")]
         public async Task<IActionResult> GetAllUsers()
         {
-            var users = _userManager.Users.ToList();
-            var result = new List<object>();
+            var users = _userManager.Users.ToList(); // Récupère tous les utilisateurs depuis aspnetusers
+            var result = new List<object>(); // Liste vide qui va contenir les DTO (object -> pas de type spécifique)
 
+            // Pour chaque utilisateur d'aspNetUsers -> on construit son DTO
             foreach (var user in users)
             {
-                var roles = await _userManager.GetRolesAsync(user);
+                var roles = await _userManager.GetRolesAsync(user); // On récupère les rôles de l'utilisateur
 
-                // Récupérer l'utilisateur dans la table Utilisateur via son IDUSER (GUID)
-                // Pour avoir accès à son ID int (clé primaire interne)
-                MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
+
+                MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection")); // Connexion base
+
+
+                // Récupère l'utilisateur de la table Utilisateur via son GUID pour avoir accès à son ID int (car aspnet n'a que le GUID)
                 Utilisateur utilisateur = (Utilisateur)repo.GetObjectById(new Utilisateur() { IdUser = user.Id });
 
+                // Construction du DTO en fusionnant les données d'identity et Utilisateur, et l'ajoute à result
                 result.Add(new DTOUtilisateursGet
                 {
-                    Id = utilisateur?.Id ?? 0,  // ID int de la table Utilisateur (pour lien avec Robot par exemple)
+                    // On remplit la DTO par les valeurs des deux sources (utilisateur.Id -> ma table, user.Id -> aspnet)
+                    Id = utilisateur?.Id ?? 0,  // ID int de la table Utilisateur 
                     IdUser = user.Id,           // GUID AspNetUsers
                     Prenom = user.Prenom,
                     Nom = user.Nom,
@@ -155,7 +191,9 @@ namespace AP_FINAL.Controllers
         }
 
 
-        // GET: api/auth/me
+
+
+        // Non utilisé
         [HttpGet("Me")]
         [Authorize]
         public async Task<IActionResult> GetCurrentUser()
@@ -179,31 +217,36 @@ namespace AP_FINAL.Controllers
             });
         }
 
+
+
+
         [HttpPut("ChangePwd")]
         [Authorize]
-        public async Task<IActionResult> ChangePassword([FromBody] ChangePasswordDto model)
+        public async Task<IActionResult> ChangePassword([FromBody] ChangePasswordDto model) // Reçoit un changePasswordDTO
         {
+            // Vérifie que les données du ChangePasswordDto respectent les règles ([Required], [MinLength(8)]...)
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
-            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            var user = await _userManager.FindByIdAsync(userId!);
+            
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier); // Récupère l'ID de l'utilisateur connecté depuis son JWT (ClaimTypes -> C'est une classe avec plein de constantes prédéfinies pour accéder aux infos courantes d'un token, et NameIdentifier contient l'id)) 
+            var user = await _userManager.FindByIdAsync(userId!); // Va chercher l'utilisateur dans aspnetusers via son id récupéré dans le token 
 
+            // Si l'utilisateur n'existe pas -> 404 au front
             if (user == null)
                 return NotFound(new { message = "Utilisateur non trouvé" });
 
-            var result = await _userManager.ChangePasswordAsync(
-                user,
-                model.CurrentPassword,
-                model.NewPassword
-            );
+            // Changement du mot de passe via Identity (vérification ancien mdp + hash du nouveau)
+            var result = await _userManager.ChangePasswordAsync(user,model.CurrentPassword,model.NewPassword);
 
+            // Si le changement a échoué -> 400 avec les erreurs au front
             if (!result.Succeeded)
                 return BadRequest(new { errors = result.Errors.Select(e => e.Description) });
 
             return Ok(new { message = "Mot de passe modifié avec succès" });
         }
     }
+
 
     public class RegisterDto
     {

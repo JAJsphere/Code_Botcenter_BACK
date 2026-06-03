@@ -23,7 +23,7 @@ namespace AP_FINAL
             );
 
             //Configuration identity (utilisateur)
-            builder.Services.AddIdentity<AppUser, IdentityRole>(options =>
+            builder.Services.AddIdentity<AppUser, IdentityRole>(options =>  
             {
                 // Configuration du mot de passe
                 options.Password.RequireDigit = true;

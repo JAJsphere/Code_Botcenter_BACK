@@ -158,3 +158,4 @@ C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\AP-FINAL\obj\Release\net9.0\refint\AP
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\AP-FINAL\obj\Release\net9.0\AP-FINAL.pdb
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\AP-FINAL\obj\Release\net9.0\AP-FINAL.genruntimeconfig.cache
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\AP-FINAL\obj\Release\net9.0\ref\AP-FINAL.dll
+C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\AP-FINAL\obj\Release\net9.0\AP-FINAL.sourcelink.json

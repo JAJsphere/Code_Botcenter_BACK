@@ -3,7 +3,6 @@ using System.ComponentModel.DataAnnotations;
 public class DTORobotGetFiltre
 {
 
-    // Les get pour les filtres
     public string? Nom { get; set; }          
     public string? NumeroSerie { get; set; }
     public string? Zone { get; set; } // Filtrer par Zone

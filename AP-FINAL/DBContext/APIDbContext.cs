@@ -16,11 +16,13 @@ namespace AP_FINAL.DBContext
 
     }
 
+    // Interface qui définit les deux méthodes pour le token
     public interface ITokenService
     {
         string GenerateAccessToken(AppUser user, IList<string> roles);
         string GenerateRefreshToken();
     }
+
 
 
     public class TokenService : ITokenService
@@ -32,6 +34,7 @@ namespace AP_FINAL.DBContext
             _configuration = configuration;
         }
 
+        // Les claims -> C'est les infos qu'on met dans le token
         public string GenerateAccessToken(AppUser user, IList<string> roles)
         {
             var claims = new List<Claim>
@@ -45,6 +48,7 @@ namespace AP_FINAL.DBContext
                 ClaimValueTypes.Integer64)
         };
 
+
             // Ajouter les rôles aux claims
             foreach (var role in roles)
                 claims.Add(new Claim(ClaimTypes.Role, role));
@@ -52,8 +56,9 @@ namespace AP_FINAL.DBContext
             var key = new SymmetricSecurityKey(
                 Encoding.UTF8.GetBytes(_configuration["Jwt:Key"]!)
             );
-            var credentials = new SigningCredentials(key, SecurityAlgorithms.HmacSha256);
+            var credentials = new SigningCredentials(key, SecurityAlgorithms.HmacSha256); // Signe le token 
 
+            // On créer le token avec toutes les infos
             var token = new JwtSecurityToken(
                 issuer: _configuration["Jwt:Issuer"],
                 audience: _configuration["Jwt:Audience"],   
@@ -61,7 +66,7 @@ namespace AP_FINAL.DBContext
                 expires: DateTime.UtcNow.AddHours(3), // Expiration du token
                 signingCredentials: credentials
             );
-
+            // Convertit le token en string et renvoie au front
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
 

@@ -13,15 +13,15 @@
 
         public class Zone : BDDObject
         {
-            //Attributs 
+            // Attributs 
             private string nomZone;
 
 
-            //Getters / Setters
+            // Getters / Setters
             public string NomZone { get => nomZone; set => nomZone = value; }
 
 
-            //Constructeurs
+            // Constructeurs
             public Zone(string nomZone) : base()
             {
                 this.nomZone = nomZone;
@@ -38,7 +38,7 @@
                 return "zone";
             }
 
-            //Colonnes pour insert / update
+            // Faire la correspondance entre la BDD et les paramètres de la requête
             public override Dictionary<string, string> GetInsertUpdateColumns()
             {
                 return new Dictionary<string, string>
@@ -48,17 +48,17 @@
             }
 
 
-            //Paramètres pour insert / update
+             // On donne les vraies valeurs aux placeholders
             public override List<IDataParameter> GetInsertUpdateParameters()
             {
                 List<IDataParameter> parameters = new List<IDataParameter>();
                 parameters.Add(new MySqlParameter("@NOMZONE", MySqlDbType.VarChar) { Value = this.nomZone });
                 return parameters;
-            }
+        }
 
 
 
-            //Colonnes pour le WHERE (prédicat)
+            // Construire les colonnes du WHERE selon les champs renseignés
             public override Dictionary<string, string> GetPredicateColumns()
             {
                 Dictionary<string, string> parameters = new Dictionary<string, string>();
@@ -72,7 +72,7 @@
 
 
 
-            //Paramètres pour le WHERE (prédicat)
+             // Assigner les valeurs des placeholders pour le prédicat
             public override List<IDataParameter> GetPredicateParameters()
             {
                 List<IDataParameter> predicates = new List<IDataParameter>();
@@ -86,7 +86,7 @@
 
 
 
-            //Créer une nouvelle instance de Zone
+            // Créer une nouvelle instance de Zone
             public override IBDDConnector getNewInstance()
             {
                 return new Zone();
@@ -96,7 +96,7 @@
 
 
 
-            //Remplir l'objet depuis un DataReader
+            // Remplir l'objet depuis un DataReader
             public override void FillWithDataReader(DbDataReader reader)
             {
                 this.Id = Convert.ToInt32(reader["ID"]);

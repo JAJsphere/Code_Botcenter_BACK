@@ -14,7 +14,7 @@ namespace Data
     {
 
         //Attributs 
-        private string idUser;
+        private string idUser; // Pour aspnet
         private string prenom;
         private string nom;
         private int? idZone;
@@ -44,34 +44,6 @@ namespace Data
         public string IdUser { get => idUser; set => idUser = value; }
 
 
-
-        // Override pour préciser la colonne de recherche selon le contexte
-        // Si IdUser est rempli (string GUID) -> on cherche par IDUSER (lien avec AspNetUsers)
-        // Sinon -> on cherche par ID (int, clé primaire interne)
-        public override Dictionary<string, string> GetPrimaryKeyColumn()
-        {
-            if (!string.IsNullOrEmpty(this.idUser))
-                return new Dictionary<string, string> { { "IDUSER", "@IDUSER" } };
-            return new Dictionary<string, string> { { "ID", "@ID" } };
-        }
-
-        // Override pour préciser les paramètres de recherche selon le contexte
-        // Si IdUser est rempli (string GUID) -> on passe @IDUSER en paramètre
-        // Sinon -> on passe @ID (int) en paramètre
-        public override List<IDataParameter> GetPrimaryKeyParameters()
-        {
-            if (!string.IsNullOrEmpty(this.idUser))
-            {
-                return new List<IDataParameter>
-        {
-            new MySqlParameter("@IDUSER", MySqlDbType.VarChar) { Value = this.idUser }
-        };
-            }
-            return new List<IDataParameter>
-    {
-        new MySqlParameter("@ID", MySqlDbType.Int32) { Value = this.Id }
-    };
-        }
 
 
 
@@ -139,13 +111,48 @@ namespace Data
 
 
 
+        // Je personnalise la méthode de la classe mère pour chercher soit par GUID soit par ID int
+        // Pour trouver un utilisateur précis par sa clé primaire (par soit ID int, soit GUID)
+        public override Dictionary<string, string> GetPrimaryKeyColumn()
+        {
+                // On vérifie si l'id d'aspnet est rempli 
+                if (!string.IsNullOrEmpty(this.idUser))
+
+                // Rempli -> On cherche par GUID
+                return new Dictionary<string, string> { { "IDUSER", "@IDUSER" } };
+
+                // Sinon -> Par ID Int 
+            return new Dictionary<string, string> { { "ID", "@ID" } };
+        }
+
+
+        // Assigner les valeurs des clés primaires 
+        public override List<IDataParameter> GetPrimaryKeyParameters()
+        {
+            // On vérifie que l'id d'aspnet est rempli
+            if (!string.IsNullOrEmpty(this.idUser))
+            {
+                return new List<IDataParameter>
+            {
+            // On assigne la valeur au guid aspnet
+            new MySqlParameter("@IDUSER", MySqlDbType.VarChar) { Value = this.idUser } 
+        };
+            }
+            return new List<IDataParameter>
+    {
+                // Sinon -> c'est un ID int, donc on assigne la valeur à l'id
+        new MySqlParameter("@ID", MySqlDbType.Int32) { Value = this.Id }
+    };
+        }
+
+
+
+
         //Créer une nouvelle instance d'Utilisateur
         public override IBDDConnector getNewInstance()
         {
             return new Utilisateur();
         }
-
-
 
 
 

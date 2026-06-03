@@ -13,15 +13,15 @@ namespace Data
     public class Fonction : BDDObject
     {
 
-        //Attributs 
+        // Attributs 
         private string libelle;
 
 
-        //Getters / Setters
+        // Getters / Setters
         public string Libelle { get => libelle; set => libelle = value; }
 
 
-        //Constructeurs
+        // Constructeurs
         public Fonction(string libelle) : base()
         {
             this.libelle = libelle;
@@ -31,13 +31,13 @@ namespace Data
 
 
 
-        //Nom de la table BDD
+        // Nom de la table BDD
         public override string GetTableName()
         {
             return "fonction";
         }
 
-        //Colonnes pour insert / update
+        // Faire la correspondance entre la BDD et les paramètres de la requête
         public override Dictionary<string, string> GetInsertUpdateColumns()
         {
             return new Dictionary<string, string>
@@ -47,7 +47,7 @@ namespace Data
         }
 
 
-        //Paramètres pour insert / update
+        // On donne les vraies valeurs aux placeholders
         public override List<IDataParameter> GetInsertUpdateParameters()
         {
             List<IDataParameter> parameters = new List<IDataParameter>();
@@ -57,7 +57,7 @@ namespace Data
 
 
 
-        //Colonnes pour le WHERE (prédicat)
+        // Construire les colonnes du WHERE selon les champs renseignés
         public override Dictionary<string, string> GetPredicateColumns()
         {
             Dictionary<string, string> parameters = new Dictionary<string, string>();
@@ -69,7 +69,7 @@ namespace Data
         }
 
 
-        //Paramètres pour le WHERE (prédicat)
+        // Assigner les valeurs des placeholders pour le prédicat
         public override List<IDataParameter> GetPredicateParameters()
         {
             List<IDataParameter> predicates = new List<IDataParameter>();
@@ -83,7 +83,7 @@ namespace Data
     
 
 
-        //Créer une nouvelle instance de Fonction
+        // Créer une nouvelle instance de Fonction
         public override IBDDConnector getNewInstance()
         {
             return new Fonction();
@@ -91,9 +91,7 @@ namespace Data
 
 
 
-
-
-        //Remplir l'objet depuis un DataReader
+        // Remplir l'objet depuis un DataReader
         public override void FillWithDataReader(DbDataReader reader)
         {
             this.Id = Convert.ToInt32(reader["ID"]);

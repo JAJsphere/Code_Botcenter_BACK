@@ -50,108 +50,48 @@ namespace AP_FINAL.Controllers
             return Utilisateur;
         }
 
-        [Route("Add")]
-        [HttpPut]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action 
-        public ActionResult<Utilisateur> Insert(Utilisateur Utilisateur)
-        {
-            MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-
-            int id = repo.SaveObject(Utilisateur);
-            if (id > 0)
-            {
-                return Ok(Utilisateur);
-            }
-            else
-            {
-                return StatusCode(500);
-            }
-        }
-
-
-        [Route("Update")]
-        [HttpPost]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action 
-        public async Task<ActionResult> Update([FromBody] DTOUtilisateursUpdate model)
-        {
-            MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-
-            // Vérifier que l'idUser est bien renseigné
-            if (string.IsNullOrEmpty(model.idUser))
-                return StatusCode(400);
-
-            // Récupérer l'utilisateur existant dans la table Utilisateur via son IDUSER
-            Utilisateur utilisateur = (Utilisateur)repo.GetObjectById(new Utilisateur() { IdUser = model.idUser });
-            if (utilisateur == null)
-                return NotFound();
-
-            // Mapper les champs de la table Utilisateur
-            utilisateur.Nom = model.Nom;
-            utilisateur.Prenom = model.Prenom;
-            utilisateur.IdZone = model.Zone;
-            repo.SaveObject(utilisateur); // Sauvegarder dans la table Utilisateur
-
-            // Récupérer le compte Identity lié via le GUID (AspNetUsers.Id = Utilisateur.IDUSER)
-            var appUser = _userManager.Users.FirstOrDefault(u => u.Id == utilisateur.IdUser);
-            Console.WriteLine("IdUser : " + utilisateur.IdUser);
-            Console.WriteLine("appUser : " + appUser);
-
-            if (appUser != null)
-            {
-                // Mapper les champs -> Login
-                appUser.Email = model.Login;
-                appUser.UserName = model.Login;
-
-                // Synchroniser Nom, Prenom, IdZone dans AspNetUsers aussi
-                appUser.Nom = model.Nom;
-                appUser.Prenom = model.Prenom;
-                appUser.IdZone = model.Zone;
-
-                await _userManager.UpdateAsync(appUser); // Sauvegarder dans AspNetUsers
-
-                // Mettre à jour le rôle (un user Identity peut avoir plusieurs rôles)
-                var currentRoles = await _userManager.GetRolesAsync(appUser);
-                await _userManager.RemoveFromRolesAsync(appUser, currentRoles); // Supprimer tous les rôles actuels
-                await _userManager.AddToRoleAsync(appUser, model.Role); // Ajouter le nouveau rôle
-            }
-
-            return Ok();
-        }
-
 
 
 
         [Route("Delete")]
         [HttpDelete]
         [Authorize(Roles = "Administrateur")]
-        public async Task<ActionResult> Delete(string idUser)
+        public async Task<ActionResult> Delete(string idUser) // Reçoit le GUID d'un utilisateur (aspnet)
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
 
-            // Vérifier que l'id reçu est valide
-            if (string.IsNullOrEmpty(idUser))
-                return StatusCode(400);
-
-            // Vérifier que l'utilisateur existe
+            // Je récupère l'utilisateur de ma table Utilisateur en cherchant par idUser, le GUID de aspnet
             Utilisateur utilisateur = (Utilisateur)repo.GetObjectById(new Utilisateur() { IdUser = idUser });
+
+            // On vérifie si l'utilisateur existe
             if (utilisateur == null)
                 return NotFound();
 
-            // Vérifier si des robots sont encore assignés à cet utilisateur
+
+
+            // Vérifier si des robots sont encore assignés à cet utilisateur (car on ne peut pas supprimer un utilisateur si lié à un robot)
+            
+            // Je récupère tous les robots qui ont l'utilisateur passé en param assigné (avec l'id INT de ma classe, car robot est lié à cet id)
             List<IBDDConnector> robots = repo.GetByPredicate(new Robot() { IdUtilisateur = utilisateur.Id });
+            // Si renvoie au moins une ligne -> Au moins un robot est lié à avec cet utilisateur -> Donc refuse suppression
             if (robots.Count > 0)
                 return BadRequest(new { title = "Vous ne pouvez pas supprimer un utilisateur qui a encore des robots assignés." });
 
-        
-            // Supprimer dans la table Utilisateur
-            bool res = repo.DeleteObject(utilisateur);
+         
+            bool res = repo.DeleteObject(utilisateur);  // Supprimer de la table Utilisateur en BDD
+
+            // Si res = false -> Erreur
             if (!res)
                 return StatusCode(500);
 
-            // Supprimer dans AspNetUsers
-            var appUser = _userManager.Users.FirstOrDefault(u => u.Id == idUser);
+
+            // Supprimer de AspNetUsers en BDD
+            // On cherche dans AspNetUsers le premier utilisateur dont l'ID correspond au idUser passé en param
+            // (SELECT * FROM AspNetUsers WHERE Id = idUser)
+            var appUser = _userManager.Users.FirstOrDefault(u => u.Id == idUser);  
+            // Si on trouve l'utilisateur
             if (appUser != null)
-                await _userManager.DeleteAsync(appUser);
+                await _userManager.DeleteAsync(appUser); // On le supprime de la BDD
 
             return Ok();
         }
@@ -160,7 +100,7 @@ namespace AP_FINAL.Controllers
 
         // Méthode pour get les utilisateurs + filtres si y'en a
         [HttpGet("GetFilteredUtilisateurs")]
-        public async Task<IEnumerable<DTOUtilisateursGet>> GetFilteredUtilisateurs([FromQuery] DTOUtilisateursGetFiltre filter)
+        public async Task<IEnumerable<DTOUtilisateursGet>> GetFilteredUtilisateurs([FromQuery] DTOUtilisateursGetFiltre filter) // Reçoit un DTOUtilisateurGetFiltre
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
 
@@ -168,27 +108,33 @@ namespace AP_FINAL.Controllers
             // Créer un prédicat vide pour la recherche
             Utilisateur predicate = new Utilisateur();
 
-
             // Appliquer les filtres uniquement s'ils sont renseignés
-            if (!string.IsNullOrEmpty(filter.Prenom)) predicate.Prenom = filter.Prenom;
-            if (!string.IsNullOrEmpty(filter.Nom)) predicate.Nom = filter.Nom;
-            if (filter.Zone != null)
-            {
-                // Chercher la zone par son nom pour récupérer son ID
-                Zone z = repo.GetByPredicate(new Zone { Id = filter.Zone.Value }).Cast<Zone>().FirstOrDefault();
-                if (z != null) predicate.IdZone = z.Id;
+
+            // Si filtre par prénom demandé
+            if (!string.IsNullOrEmpty(filter.Prenom)) 
+                predicate.Prenom = filter.Prenom; // J'assigne à l'attribut Prenom de la classe Utilisateur, le prenom reçu par le front
+
+            // Si filtre par nom demandé
+            if (!string.IsNullOrEmpty(filter.Nom)) 
+                predicate.Nom = filter.Nom;
+
+            // Si filtre par zone demandé 
+            if(filter.Zone != null)
+{
+                predicate.IdZone = filter.Zone.Value;
             }
 
 
-            // Récupérer les utilisateurs depuis la BDD selon le prédicat
+            // Récupérer les utilisateurs depuis la BDD selon le filtre choisi
             List<Utilisateur> utilisateurs = repo.GetByPredicate(predicate).Cast<Utilisateur>().ToList();
 
 
 
-            // Charger la Zone complète pour chaque utilisateur (clé étrangère)
+            // Charger la Zone complète pour chaque utilisateur 
             foreach (var utilisateur in utilisateurs)
             {
-                if (utilisateur.Zone?.Id > 0)
+                // Va chercher la zone complète en BDD par son ID et on remplace l'objet Zone qui n'avait que l'id, par l'objet zone complet avec toutes les infos
+                if (utilisateur.Zone?.Id > 0) // Verifie si la zone existe avec ID valide (? -> rend à null et évite crash)
                     utilisateur.Zone = (Zone)repo.GetObjectById(new Zone() { Id = utilisateur.Zone.Id });
             }
 
@@ -196,22 +142,25 @@ namespace AP_FINAL.Controllers
             var result = new List<DTOUtilisateursGet>();
 
 
-            // Pour chaque utilisateur récupérés
+            // Pour chaque utilisateur récupéré (par la requête filtrée)
             foreach (var utilisateur in utilisateurs)
             {
                 // Chercher le compte Identity lié via IdUser
+                // On cherche dans AspNetUsers l'utilisateur dont l'Id (GUID) correspond à l'IdUser de la table Utilisateur
                 var appUser = _userManager.Users.FirstOrDefault(u => u.Id == utilisateur.IdUser);
 
                 string login = "Inconnu";
                 string role = "Inconnu";
 
+                // On vérifie qu'un compte identity correspond bien à cet utilisateur (utilisateur de la ta
                 if (appUser != null)
                 {
                     // Récupérer le login depuis Identity
-                    login = appUser.UserName ?? "Inconnu";
+                    login = appUser.UserName ?? "Inconnu"; // On assigne UserName de AppUser (contenant le login) à la variable
+
                     // Récupérer le premier rôle depuis Identity
-                    var roles = await _userManager.GetRolesAsync(appUser);
-                    role = roles.FirstOrDefault() ?? "Inconnu";
+                    var roles = await _userManager.GetRolesAsync(appUser); // Retourne une liste de tous les rôles de cet utilisateur 
+                    role = roles.FirstOrDefault() ?? "Inconnu"; // On place le premier rôle retourné dans la variable 
 
                 }
 
@@ -219,17 +168,17 @@ namespace AP_FINAL.Controllers
                 result.Add(new DTOUtilisateursGet
                 {
 
-                    Id = utilisateur.Id, // Id int (ma classe)
-                    IdUser = utilisateur.IdUser, // Id string (aspnet GUID)
+                    Id = utilisateur.Id, // J'assigne à ma DTO la valeur de l'id INT de mon utilisateur récupéré en BDD
+                    IdUser = utilisateur.IdUser,
                     Prenom = utilisateur.Prenom ?? "Inconnu",
                     Nom = utilisateur.Nom ?? "Inconnu",
                     Zone = utilisateur.Zone.Id,
-                    Login = login,
-                    Role = role
+                    Login = login, // Ma variable login créée et remplie avec Identity
+                    Role = role // Ma variable de rôle créée et remplie avec Identity
                 });
             }
 
-            return result;
+            return result; 
         }
 
     }

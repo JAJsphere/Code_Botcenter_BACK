@@ -10,3 +10,4 @@ C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Repository\obj\Release\net9.0\Reposit
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Repository\obj\Release\net9.0\refint\Repository.dll
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Repository\obj\Release\net9.0\Repository.pdb
 C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Repository\obj\Release\net9.0\ref\Repository.dll
+C:\Users\jadev\Downloads\AP-FINAL\AP-FINAL\Repository\obj\Release\net9.0\Repository.sourcelink.json

@@ -3,7 +3,6 @@ using System.ComponentModel.DataAnnotations;
 public class DTOMaintenancesUpdate
 {
 
-    // On peut modifier TOUTE la maintenance
     public int Id { get; set; }
 
     [Required(ErrorMessage = "La description est obligatoire.")]

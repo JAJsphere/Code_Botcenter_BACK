@@ -32,6 +32,8 @@ namespace AP_FINAL.Controllers
             return Etats;
         }
 
+
+
         [Route("Single")]
         [HttpGet]
         [Authorize]
@@ -44,88 +46,14 @@ namespace AP_FINAL.Controllers
             return Etat;
         }
 
-        [Route("Add")]
-        [HttpPut]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action
-        public ActionResult<Etat> Insert(Etat Etat)
-        {
-            MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-
-            int id = repo.SaveObject(Etat);
-            if (id > 0)
-            {
-                return Ok(Etat);
-            }
-            else
-            {
-                return StatusCode(500);
-            }
-        }
-
-
-        [Route("Update")]
-        [HttpPost]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action 
-        public ActionResult<Etat> Update(Etat Etat)
-        {
-            MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-
-            if (Etat.Id > 0)
-            {
-
-                int id = repo.SaveObject(Etat);
-
-                if (id > 0)
-                {
-                    return Ok(Etat);
-                }
-                else
-                {
-                    return StatusCode(500);
-                }
-            }
-            else
-            {
-                return StatusCode(400);
-            }
-        }
-
-        [Route("Delete")]
-        [HttpDelete]
-        [Authorize(Roles = "Administrateur")] // Seulement les admin peuvent réaliser l'action 
-        public ActionResult<Etat> Delete(Etat Etat)
-        {
-            MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-
-            if (Etat.Id > 0)
-            {
-
-                bool res = repo.DeleteObject(Etat);
-
-                if (res)
-                {
-                    return Ok(Etat);
-                }
-                else
-                {
-                    return StatusCode(500);
-                }
-            }
-            else
-            {
-                return StatusCode(400);
-            }
-        }
-
 
 
 
 
         // Méthode qui renvoie les états avec filtre s'il y a
         [HttpGet("GetFilteredEtats")]
-        public IEnumerable<DTOEtatsGet> GetFilteredEtats([FromQuery] DTOEtatsGetFiltre filter)
+        public IEnumerable<DTOEtatsGet> GetFilteredEtats([FromQuery] DTOEtatsGetFiltre filter) // Reçoit un dtoetatsgetfiltre
         {
-
 
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
 
@@ -136,14 +64,17 @@ namespace AP_FINAL.Controllers
 
             // Appliquer uniquement les filtres fournis
 
-            if (!string.IsNullOrEmpty(filter.Libelle))
-                predicate.Libelle = filter.Libelle;
+            // Filter par libelle d'état
+            if (!string.IsNullOrEmpty(filter.Libelle)) // Vérifie si le filtre par libelle est demandé
+                predicate.Libelle = filter.Libelle; // On l'ajoute dans le prédicat 
 
-
+            // Constuire la requête avec comme prédicat le filtre libelle
             List<Etat> etats = repo.GetByPredicate(predicate).Cast<Etat>().ToList();
 
 
-            // Convertir en DTO avant de retourner -> mon DTO qui get les Zones
+
+            // Renvoyer au front la liste des états filtrés
+            // Pour chaque état de la liste, on créer un objet DTOEtatGet et on le remplit avec les valeurs de l'état
             return etats.Select(etat => new DTOEtatsGet
             {
                 idEtat = etat.Id,

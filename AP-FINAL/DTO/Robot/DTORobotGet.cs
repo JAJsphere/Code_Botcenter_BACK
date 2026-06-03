@@ -1,7 +1,6 @@
 public class DTORobotGet
 {
 
-    // Pour get les robots sans filtre
     public required int IdRobot {  get; set; }
     public required string Nom { get; set; }
     public required string NumeroSerie { get; set; }

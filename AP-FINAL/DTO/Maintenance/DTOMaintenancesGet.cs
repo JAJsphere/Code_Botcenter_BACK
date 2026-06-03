@@ -3,7 +3,6 @@ using Data;
 public class DTOMaintenancesGet
 {
 
-    // Pour get les maintenances sans filtre
     public required int Id { get ; set; }
     public required string DescPanne { get; set; }
     public required DateTime DateDebut { get; set; }

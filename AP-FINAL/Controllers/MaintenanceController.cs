@@ -32,6 +32,8 @@ namespace AP_FINAL.Controllers
             return Maintenances;
         }
 
+
+
         [Route("Single")]
         [HttpGet]
         [Authorize] // Tous les utilisateurs connectés peuvent réaliser l'action (admin et user)
@@ -46,39 +48,58 @@ namespace AP_FINAL.Controllers
 
 
 
+
+
         [Route("Add")]
         [HttpPut]
         [Authorize] // Tous les utilisateurs connectés peuvent réaliser l'action (admin et user)
-        public ActionResult<Maintenance> Insert(DTOMaintenancesPost model)
+        public ActionResult<Maintenance> Insert(DTOMaintenancesPost model) // Reçoit un DTOMaintenancesPost
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
 
-            // Vérification AVANT de créer la maintenance
-            Robot robot = (Robot)repo.GetObjectById(new Robot() { Id = model.IdRobot });
-            Etat etatActif = repo.GetByPredicate(new Etat { Libelle = "Actif" })
-                                 .Cast<Etat>().FirstOrDefault();
 
+            // Cherche le robot qui possède l'id model.idRobot -> on le récupère
+            Robot robot = (Robot)repo.GetObjectById(new Robot() { Id = model.IdRobot }); 
+
+            // Je récupère depuis la BDD, l'état dont le libelle est Actif
+            Etat etatActif = repo.GetByPredicate(new Etat { Libelle = "Actif" }).Cast<Etat>().FirstOrDefault();
+
+            // On vérifie si le robot qu'on veut mettre en maintenance est actif
             if (robot.IdEtat != etatActif.Id)
-                return StatusCode(400); // Robot pas Actif -> on refuse
-                                       
+                return StatusCode(400);
 
+            // Création d'un objet Maintenance et remplissant ses attributs avec les valeurs de la DTO (DTOMaintenancesPost, reçu par le front)
             Maintenance maintenance = new Maintenance
             {
-                DescPanne = model.DescPanne,
+                // On assigne aux attributs de la classe Maintenance, les données de la dto reçue
+                DescPanne = model.DescPanne, 
                 DateDebut = model.DateDebut,
                 IdRobot = model.IdRobot,
                 IdUtilisateur = model.IdUtilisateur
             };
 
-            int id = repo.SaveObject(maintenance);
+            int id = repo.SaveObject(maintenance); // Sauvegarde l'objet en BDD et récupère son id
+
 
             // Mettre le robot en Maintenance
-            Etat etatMaintenance = repo.GetByPredicate(new Etat { Libelle = "Maintenance" })
-                                       .Cast<Etat>().FirstOrDefault();
-            robot.IdEtat = etatMaintenance.Id;
-            repo.SaveObject(robot);
 
-            return id > 0 ? Ok(maintenance) : StatusCode(500);
+            // On récupère l'état Maintenance de la table Etat
+            Etat etatMaintenance = repo.GetByPredicate(new Etat { Libelle = "Maintenance" }).Cast<Etat>().FirstOrDefault();
+
+            // On fait passer l'état de "Actif" à "Maintenance" le robot
+            robot.IdEtat = etatMaintenance.Id;
+            repo.SaveObject(robot); // On sauvegarde en BDD l'état du robot
+
+
+            // Si id auto généré -> Maintenance créée
+            if (id > 0)
+            {
+                return Ok(maintenance);
+            }
+            else
+            {
+                return StatusCode(500);
+            }
         }
 
 
@@ -88,15 +109,15 @@ namespace AP_FINAL.Controllers
         [Route("Update")]
         [HttpPost]
         [Authorize] // Tous les utilisateurs connectés peuvent réaliser l'action (admin et user)
-        public ActionResult<Maintenance> Update(DTOMaintenancesUpdate model)
+        public ActionResult<Maintenance> Update(DTOMaintenancesUpdate model) // Reçoit un DTOMaintenancesUpdate
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
 
-            if (model.Id <= 0) return StatusCode(400);
-
+            // On met à jour la maintenance avec les nouvelles valeurs envoyées par la DTO
             Maintenance maintenance = new Maintenance
             {
-                Id = model.Id,
+                // Assigne aux attributs de la classe maintenance, les données envoyées par la dtoupdate
+                Id = model.Id, 
                 DescPanne = model.DescPanne,
                 DateDebut = model.DateDebut,
                 IdRobot = model.IdRobot,
@@ -104,66 +125,73 @@ namespace AP_FINAL.Controllers
    
             };
 
-            int id = repo.SaveObject(maintenance);
-            return id > 0 ? Ok(maintenance) : StatusCode(500);
+            int id = repo.SaveObject(maintenance); // Sauvegarde en BDD les modifs et récupère l'id 
+
+            // Si ID auto généré -> maintenance modifiée
+            if (id > 0)
+            {
+                return Ok(maintenance);
+            }
+            else
+            {
+                return StatusCode(500);
+            }
         }
+
+
+
 
         [Route("Delete")] 
         [HttpDelete] 
         [Authorize] 
-        public ActionResult Delete(int id) // Méthode qui supprime une maintenance selon son id
+        public ActionResult Delete(int id) // Reçoit l'id de la maintenance à supprimers envoyé par le front
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-            // Création du repository avec la chaîne de connexion à la base de données
 
-            if (id <= 0) return StatusCode(400);
-            // Vérifie que l'id est valide, sinon retourne une erreur 400 (requête invalide)
-
-            // Récupération de la maintenance à supprimer
+            // Récupération de la maintenance à supprimer à partir de l'ID passé en param
             Maintenance maintenance = (Maintenance)repo.GetObjectById(new Maintenance() { Id = id });
-            // On récupère l'objet maintenance correspondant à l'id
 
-            if (maintenance == null) return NotFound();
-            // Si aucune maintenance n'est trouvée, on retourne une erreur 404
-
-            // Initialisation du robot à null
+            // Si maintenance n'existe pas -> erreur
+            if (maintenance == null) 
+                return NotFound();
+            
+            // Initialisation du robot à null 
             Robot robot = null;
 
-            // Vérifie si la maintenance est liée à un robot
+            // Vérifie si la maintenance est liée à un robot (si idRobot n'est pas null)
             if (maintenance.IdRobot.HasValue)
             {
+                // Récupération du robot dont l'ID correspond à l'idRobot de la maintenance (.value car IdRobot est nullable)
                 robot = (Robot)repo.GetObjectById(new Robot() { Id = maintenance.IdRobot.Value });
-                // Récupération du robot associé à la maintenance
+                
             }
 
-            // Suppression de la maintenance en base de données
-            bool res = repo.DeleteObject(new Maintenance() { Id = id });
-            // On supprime la maintenance en utilisant son id
-
-            if (!res) return StatusCode(500);
-            // Si la suppression échoue, on retourne une erreur serveur
-
-            // Si un robot est associé à la maintenance
+         
+            bool res = repo.DeleteObject(new Maintenance() { Id = id }); // Suppression de la maintenance en BDD
+     
+            // Si res = false -> Erreur serveur
+            if (!res) 
+                return StatusCode(500);
+    
+            // Si un robot est associé à la maintenance (si on a bien trouvé un robot lié à cette maintenace)
             if (robot != null)
             {
                 // Récupération de l'état "Actif" dans la base de données
-                Etat etatActif = repo.GetByPredicate(new Etat { Libelle = "Actif" })
-                                     .Cast<Etat>() // Conversion des résultats en objets de type Etat
-                                     .FirstOrDefault(); // On prend le premier résultat trouvé
+                Etat etatActif = repo.GetByPredicate(new Etat { Libelle = "Actif" }).Cast<Etat>().FirstOrDefault(); // On prend le premier résultat trouvé
 
                 // Vérifie que l'état "Actif" existe
                 if (etatActif != null)
                 {
-                    robot.IdEtat = etatActif.Id;
                     // On met à jour l'état du robot en "Actif"
+                    robot.IdEtat = etatActif.Id;
+                    
+                    repo.SaveObject(robot); // Sauvegarde du robot avec son nouvel état en base de données
 
-                    repo.SaveObject(robot);
-                    // Sauvegarde du robot avec son nouvel état en base de données
                 }
             }
 
-            return Ok();
-            // Retourne une réponse HTTP 200 pour indiquer que la suppression a réussi
+            return Ok(); // Suppression réussie 
+            
         }
 
 
@@ -172,29 +200,49 @@ namespace AP_FINAL.Controllers
         [Route("Patch")]
         [HttpPatch]
         [Authorize] // Tous les utilisateurs connectés peuvent réaliser l'action (admin et user)
-        public ActionResult Patch(int id, DTOMaintenancesPatch model)
+        public ActionResult Patch(int id, DTOMaintenancesPatch model) // Reçoit l'id de la maintenance à modifier, et les champs à modifier
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
 
-            if (id <= 0) return StatusCode(400);
-
+            // Récupère la maintenance en BDD à partir de son ID reçu en param
             Maintenance maintenance = (Maintenance)repo.GetObjectById(new Maintenance() { Id = id });
-            if (maintenance == null) return NotFound();
 
+            // Vérifie si la maintenance existe
+            if (maintenance == null) 
+                return NotFound();
+
+
+            // Assigne aux attributs de la classe maintenance, les données envoyées par la DTOPatch
             maintenance.DescSolution = model.DescSolution;
             maintenance.DateFin = model.DateFin;
 
-            int res = repo.SaveObject(maintenance);
+            int res = repo.SaveObject(maintenance); // Sauvegarde la maintenance avec les donnés mises à jour 
 
-            // AJOUT : on remet le robot en état "Actif" quand la maintenance est terminée
+
+
+            // On remet le robot en état "Actif" quand la maintenance est terminée
+
+            // Je récupère le robot par son ID lié à la maintenance
             Robot robot = (Robot)repo.GetObjectById(new Robot() { Id = maintenance.IdRobot.Value });
-            Etat etatActif = repo.GetByPredicate(new Etat { Libelle = "Actif" })
-                                 .Cast<Etat>().FirstOrDefault();
-            robot.IdEtat = etatActif.Id;
-            repo.SaveObject(robot);
-          
 
-            return res > 0 ? Ok() : StatusCode(500);
+            // Je récupère l'état "Actif" par son libelle 
+            Etat etatActif = repo.GetByPredicate(new Etat { Libelle = "Actif" }).Cast<Etat>().FirstOrDefault();
+
+            // Je remplace l'état du robot "En maintenance" par "Actif"
+            robot.IdEtat = etatActif.Id;
+            repo.SaveObject(robot); // Je sauvegarde le robot avec l'état modifié en BDD
+
+            // res > 0 -> Au moins une ligne a été modifiée donc sauvegarde réussie
+            if (res > 0)
+            {
+                return Ok();
+            }
+            else
+            {
+                return StatusCode(500);
+            }
+
+
         }
 
 
@@ -203,53 +251,52 @@ namespace AP_FINAL.Controllers
 
         // Méthode qui renvoie les maintenances avec filtre s'il y a
         [HttpGet("GetFilteredMaintenances")]
-        public IEnumerable<DTOMaintenancesGet> GetFilteredMaintenances([FromQuery] DTOMaintenancesGetFiltre filter)
+        public IEnumerable<DTOMaintenancesGet> GetFilteredMaintenances([FromQuery] DTOMaintenancesGetFiltre filter) // Reçoit un DTOMaintenancesGetFiltre
         {
             MysqlRepository repo = new MysqlRepository(_configuration.GetConnectionString("DefaultConnection"));
-
 
 
             // Créer un objet Zone vide pour passer à GetByPredicate
             Maintenance predicate = new Maintenance();
 
 
-
-            // Résoudre l'ID de l'utilisateur
+            // Si le front a renvoyé un filtre par utilisateur
             if (!string.IsNullOrEmpty(filter.Utilisateur))
             {
-                predicate.IdUtilisateur = int.Parse(filter.Utilisateur);
+                predicate.IdUtilisateur = int.Parse(filter.Utilisateur); // On l'ajoute au prédicat
             }
 
-            // Résoudre l'ID du robot depuis son nom
+            // Si le front a renvoyé un filtre par robot (le front renvoie une string, mais ma classe maintenance stocke l'id du robot pas son nom)
             if (!string.IsNullOrEmpty(filter.Robot))
             {
-                Robot r = repo.GetByPredicate(new Robot { Nom = filter.Robot })
-                              .Cast<Robot>().FirstOrDefault();
-                if (r != null) predicate.IdRobot = r.Id;
+                Robot r = repo.GetByPredicate(new Robot { Nom = filter.Robot }).Cast<Robot>().FirstOrDefault(); // Je vais chercher l'id correspondant au nom du robot dans sa table
+                if (r != null) predicate.IdRobot = r.Id; // Je l'ajoute au prédicat
             }
 
-
+            // Constuire la requête avec comme prédicat le ou les filtres demandés
             List<Maintenance> maintenances = repo.GetByPredicate(predicate).Cast<Maintenance>().ToList();
 
 
-
-            // Charger les objets liés -> FK (pour le get simple)
+           
+            // Pour chaque maintenance de la liste renvoyé par getByPredicate -> on charge ses objets liés complets
             foreach (var maintenance in maintenances)
             {
-                if (maintenance.IdUtilisateur.HasValue)
-                    maintenance.Utilisateur = (Utilisateur)repo.GetObjectById(
-                        new Utilisateur() { Id = maintenance.IdUtilisateur.Value });
+
+                // Va chercher l'utilisateur complet en BDD par son ID et on remplace l'objet Utilisateur qui n'avait que l'id, par l'objet Utilisateur complet avec toutes 
+                if (maintenance.IdUtilisateur.HasValue) 
+                    maintenance.Utilisateur = (Utilisateur)repo.GetObjectById(new Utilisateur() { Id = maintenance.IdUtilisateur.Value });
 
                 if (maintenance.IdRobot.HasValue)
-                    maintenance.Robot = (Robot)repo.GetObjectById(
-                        new Robot() { Id = maintenance.IdRobot.Value });
+                    maintenance.Robot = (Robot)repo.GetObjectById(new Robot() { Id = maintenance.IdRobot.Value });
             }
 
 
-            // Convertir en DTO
+
+            // Je renvoie au front la liste des maintenances filtrés
+            // Pour chaque maintenance de la liste, on créer un objet DTOMaintenancesGet et on la remplit avec les valeurs de la maintenance
             return maintenances.Select(maintenance => new DTOMaintenancesGet
             {
-                Id = maintenance.Id,
+                Id = maintenance.Id, // J'assigne la valeur de l'id de l'objet Maintenance (qui vient de la BDD) au champ Id de DTOMaintenancesGet pour le renvoyer au front
                 DescPanne = maintenance.DescPanne,
                 DateDebut = maintenance.DateDebut.Value,
                 DescSolution = maintenance.DescSolution,

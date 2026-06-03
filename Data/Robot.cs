@@ -58,13 +58,14 @@ namespace Data
 
 
 
-        //Nom de la table BDD
+        // Nom de la table BDD
         public override string GetTableName()
         {
             return "robot";
         }
 
-        //Colonnes pour insert / update
+
+        // Faire la correspondance entre la BDD et les paramètres de la requête
         public override Dictionary<string, string> GetInsertUpdateColumns()
         {
             return new Dictionary<string, string>
@@ -79,7 +80,7 @@ namespace Data
         }
 
 
-        //Paramètres pour insert / update
+        // On donne les vraies valeurs aux placeholders
         public override List<IDataParameter> GetInsertUpdateParameters()
         {
             List<IDataParameter> parameters = new List<IDataParameter>();
@@ -94,31 +95,30 @@ namespace Data
 
 
 
-        //Colonnes pour le WHERE (prédicat)
+        // Construire les colonnes du WHERE selon les champs renseignés 
         public override Dictionary<string, string> GetPredicateColumns()
         {
 
             Dictionary<string, string> parameters = new Dictionary<string, string>();
 
+            // Parameters.add -> Ajoute d'une condition dans le where
             if (!string.IsNullOrEmpty(Nom)) parameters.Add("NOM", "@NOM" );
             if (!string.IsNullOrEmpty(NumeroSerie)) parameters.Add ("NUMEROSERIE", "@NUMEROSERIE" );
             if (this.IdFonction.HasValue) parameters.Add("IDFONCTION", "@IDFONCTION");
             if (this.IdEtat.HasValue) parameters.Add("IDETAT", "@IDETAT");
             if (this.IdZone.HasValue) parameters.Add("IDZONE", "@IDZONE");
             if (this.IdUtilisateur.HasValue) parameters.Add("IDUTILISATEUR", "@IDUTILISATEUR");
-
-            return parameters;
+            return parameters;      
 
         }
 
 
 
 
-        //Paramètres pour le WHERE (prédicat)
+        // Assigner les valeurs des placeholders pour le prédicat
         public override List<IDataParameter> GetPredicateParameters()
         {
             List<IDataParameter> predicates = new List<IDataParameter>();
-
 
             if (!string.IsNullOrEmpty(Nom)) predicates.Add(new MySqlParameter("@NOM", MySqlDbType.VarChar) { Value = this.nom });
             if (!string.IsNullOrEmpty(NumeroSerie)) predicates.Add(new MySqlParameter("@NUMEROSERIE", MySqlDbType.VarChar) { Value = this.numeroSerie });
@@ -126,77 +126,31 @@ namespace Data
             if (this.IdEtat.HasValue) predicates.Add(new MySqlParameter("@IDETAT", MySqlDbType.Int32) { Value = this.IdEtat });
             if (this.IdZone.HasValue) predicates.Add(new MySqlParameter("@IDZONE", MySqlDbType.Int32) { Value = this.IdZone });
             if (this.IdUtilisateur.HasValue) predicates.Add(new MySqlParameter("@IDUTILISATEUR", MySqlDbType.Int32) { Value = this.IdUtilisateur });
-
             return predicates;
         }
 
 
 
 
-        //Créer une nouvelle instance de Robot
+        // Créer un robot vide qu'on va remplir juste après
+        // Une instance = une ligne renvoyée en BDD
         public override IBDDConnector getNewInstance()
         {
             return new Robot();
         }
 
 
-
-
-
-        //Remplir l'objet depuis un DataReader
-        /*   public override void FillWithDataReader(DbDataReader reader)
-           {
-               this.Id = Convert.ToInt32(reader["ID"]);
-               this.nom = reader["NOM"].ToString();
-               this.numeroSerie = reader["NUMEROSERIE"].ToString();
-
-
-               this.IdFonction = Convert.ToInt32(reader["IDFONCTION"]);
-               this.Fonction = new Fonction
-               {
-
-                   Id = this.IdFonction.Value
-
-               };
-
-
-               this.IdEtat = Convert.ToInt32(reader["IDETAT"]);
-               this.Etat = new Etat
-               {
-
-                   Id = this.IdEtat.Value
-
-               };
-
-
-               this.IdZone = Convert.ToInt32(reader["IDZONE"]);
-               this.Zone = new Zone
-               {
-
-                   Id = this.IdZone.Value
-
-               };
-
-
-               this.IdUtilisateur = Convert.ToInt32(reader["IDUTILISATEUR"]);
-               this.Utilisateur = new Utilisateur
-               {
-
-                   Id = this.IdUtilisateur.Value
-
-               };
-       }*/
-
-
-
-
+        // Remplissage de l'objet avec les valeurs retournées par la requête faite à la BDD -> Lire depuis la BDD
         public override void FillWithDataReader(DbDataReader reader)
         {
+            // On prend la valeur qu'on lit en base "ID", on la convertit (car le reader renvoie chaque valeur en object), et on l'assigne à l'id (venant de BDDObject)
             this.Id = Convert.ToInt32(reader["ID"]);
             this.nom = reader["NOM"].ToString();
             this.numeroSerie = reader["NUMEROSERIE"].ToString();
 
+            // On lit l'ID de la fonction renvoyée
             this.IdFonction = Convert.ToInt32(reader["IDFONCTION"]);
+            // Puis on créer une nouvelle fonction avec l'id récupéré
             this.Fonction = new Fonction { Id = this.IdFonction.Value };
 
             this.IdEtat = Convert.ToInt32(reader["IDETAT"]);
@@ -205,7 +159,9 @@ namespace Data
             this.IdZone = Convert.ToInt32(reader["IDZONE"]);
             this.Zone = new Zone { Id = this.IdZone.Value };
 
+            // On vérifie si l'idutilisateur existe ou pas en base 
             this.IdUtilisateur = reader["IDUTILISATEUR"] == DBNull.Value ? null : Convert.ToInt32(reader["IDUTILISATEUR"]);
+            // S'il existe on créer l'objet Utilisateur en lui donnant l'id récupéré en base
             if (this.IdUtilisateur.HasValue)
                 this.Utilisateur = new Utilisateur { Id = this.IdUtilisateur.Value };
         }
